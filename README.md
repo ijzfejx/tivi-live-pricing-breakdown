@@ -180,8 +180,4 @@ A few important caveats when reading these reviews:
 
 The honest takeaway: Tivi-Live isn't universally loved, and there are real risks around service consistency and refund processing. The 24-hour free trial and 7-day money-back guarantee exist precisely to mitigate this — use them. Don't commit to a 12-month plan until you've confirmed the service works reliably on your setup over at least a few weeks.
 
-## Setting Up Tivi-Live in 5 Minutes
 
-One of the genuine advantages of IPTV over cable is setup. No technician visit, no installation window, no equipment rental. Here's the entire process:
-
-1. **Subscribe** (or start with the free trial
